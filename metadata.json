@@ -1,0 +1,5 @@
+{
+  "name": "MapLeads Refiner",
+  "description": "Intelligent CSV filtering tool for Google Maps results. Automatically extracts search keywords and suggests category-based filters using AI to improve lead quality.",
+  "requestFramePermissions": []
+}
